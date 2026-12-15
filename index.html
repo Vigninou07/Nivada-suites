@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résidence NIVADA SUITES | Porto-Novo (version B)</title>
+<meta name="claude:search" content="Version B du site vitrine d'une résidence hôtelière à Porto-Novo, au Bénin, au style éditorial ensoleillé : blanc chaud, sable, bleu océan et orange soleil, photos aux coins arrondis, palette crème homogène avec un seul accent orange. On y choisit un logement, ses dates et le nombre de personnes, on voit le total estimé du séjour et on envoie la demande de réservation sur WhatsApp. Page avec logements et tarifs, salle de manifestations, galerie photo et vidéo, avis clients Google, questions fréquentes et accès.">
+<meta name="description" content="Résidence NIVADA SUITES à Porto-Novo (Ouando) : studios, chambres-salon et suites de 20 000 à 70 000 F la nuit. Réservation simple sur WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Playfair+Display:ital,wght@1,500&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+  --fond:#FBF6EE;--sable:#F2E3CB;--sable2:#E9D3AF;--blanc:#fff;
+  --nuit:#0A2D3B;--ocean:#0B5F7C;--ciel:#8FC9DB;
+  --soleil:#F29B33;--soleil-f:#D9761A;--or:#C5A46D;
+  --wa:#1E9E55;--ink:#1D2B30;--doux:#5B6A6F;--ligne:rgba(10,45,59,.13);
+  --serif:'Gloock',Georgia,'Times New Roman',serif;--sans:'Schibsted Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--fond);color:var(--ink);font:17px/1.62 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;margin:0;color:var(--nuit);letter-spacing:-.01em}
+h1{font-size:clamp(46px,7vw,96px);letter-spacing:-.025em}
+h2{font-size:clamp(36px,4.8vw,60px);letter-spacing:-.02em}
+h3{font-size:28px}
+em{font-style:italic}
+h1 em,h2 em,.pied .grand em{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-style:italic;letter-spacing:-.01em}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:110px 0}
+.chapo{font-size:19px;color:var(--doux);max-width:560px;margin-top:18px;line-height:1.55}
+.surtitre{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--ocean);font-weight:500;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;border:0;font:500 16px var(--sans);text-decoration:none;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--ciel);outline-offset:3px}
+.btn.plein{background:var(--nuit);color:#fff}
+.btn.plein:hover{background:var(--ocean)}
+.btn.soleil{background:var(--soleil);color:#2B1500}
+.btn.soleil:hover{background:#F7AE52}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.wa:hover{background:#178547}
+.btn.trait{background:transparent;color:var(--nuit);box-shadow:inset 0 0 0 1.5px var(--nuit)}
+.btn.trait:hover{background:var(--nuit);color:#fff}
+.lien{font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--soleil);padding-bottom:2px}
+.todo{outline:2px dashed var(--soleil-f);outline-offset:4px}
+.tag{display:inline-block;font:500 13px var(--sans);color:#7A3A00;background:#FFE2BC;border-radius:6px;padding:2px 8px}
+.soleil-raye{position:absolute;pointer-events:none}
+
+/* En-tête */
+header{position:sticky;top:0;z-index:30;background:rgba(251,246,238,.9);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--ligne)}
+.nav{display:flex;align-items:center;gap:28px;height:76px}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.marque img{width:46px;height:46px}
+.marque span{font:400 25px var(--serif);color:var(--nuit);letter-spacing:-.01em;white-space:nowrap}
+.menu{display:flex;gap:26px;font-size:15px}
+.menu a{text-decoration:none;color:var(--doux);transition:color .2s}
+.menu a:hover{color:var(--nuit)}
+.tel{font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap}
+@media(max-width:1040px){.menu,.tel{display:none}}
+
+/* Accueil */
+.hero{position:relative;padding:72px 0 120px;overflow:hidden;background:linear-gradient(180deg,#FCE7C7 0%,var(--fond) 78%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;position:relative}
+.hero h1 em{color:var(--ocean)}
+.hero .chapo{font-size:20px;margin-top:26px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px;align-items:center}
+.fond-photos{position:relative;height:600px}
+.arche{position:absolute;overflow:hidden;border-radius:28px;box-shadow:0 30px 60px rgba(10,45,59,.18)}
+.hero .surtitre{display:inline-flex;gap:8px;background:#fff;border-radius:999px;padding:8px 16px 8px 12px;box-shadow:0 8px 24px rgba(10,45,59,.08);margin-bottom:24px}
+.hero .surtitre svg{color:var(--soleil-f)}
+.arche img{width:100%;height:100%;object-fit:cover}
+.a1{width:68%;height:86%;right:0;top:2%;transform:rotate(2deg)}
+.a2{width:44%;height:40%;left:0;bottom:0;border-radius:22px;border:8px solid #fff;transform:rotate(-4deg)}
+.hero .soleil-raye{width:440px;right:-60px;top:-40px;opacity:.9}
+.pastille{position:absolute;left:6%;top:12%;width:136px;height:136px;border-radius:50%;background:var(--nuit);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.15;transform:rotate(-8deg);box-shadow:0 16px 34px rgba(10,45,59,.28)}
+.pastille small{font-size:13px;opacity:.75}
+.pastille b{font:400 28px var(--serif);color:#FFD08A;font-weight:400;margin:4px 0}
+
+/* Barre de réservation */
+.barre{position:relative;z-index:5;margin-top:-64px}
+.carte-res{background:#fff;border-radius:28px;box-shadow:0 30px 70px rgba(10,45,59,.14);padding:12px;display:grid;grid-template-columns:1.6fr 1fr 1fr .75fr auto;align-items:stretch}
+.champ{padding:12px 20px;border-right:1px solid var(--ligne);display:flex;flex-direction:column;justify-content:center}
+.champ:nth-child(4){border-right:0}
+label{display:block;font-size:13px;font-weight:500;color:var(--doux);margin-bottom:4px}
+.carte-res input,.carte-res select{border:0;background:transparent;padding:0;min-height:32px;font-size:17px;font-weight:500}
+input,select,textarea{width:100%;min-height:50px;border:1.5px solid var(--ligne);border-radius:14px;background:var(--fond);padding:10px 14px;font:16px var(--sans);color:var(--ink)}
+textarea{min-height:100px;resize:vertical}
+.carte-res .btn{min-height:64px;border-radius:20px;padding:0 30px}
+.resume{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;font-size:15px;color:var(--doux);padding:14px 20px 8px;border-top:1px solid var(--ligne);margin-top:10px}
+.resume b{color:var(--nuit);font:400 22px var(--serif)}
+.resume .err{color:#B3261E;font-weight:500}
+@media(max-width:1040px){.carte-res{grid-template-columns:1fr 1fr}.champ:first-child{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--ligne)}.champ:nth-child(3){border-right:0}.champ:nth-child(4){grid-column:1/-1;border-top:1px solid var(--ligne)}.carte-res .btn{grid-column:1/-1;margin-top:8px}}
+
+/* Logements */
+.tete{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.logements{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 32px;margin-top:64px}
+.log{display:flex;flex-direction:column;gap:16px}
+.log figure{margin:0;position:relative;aspect-ratio:4/3.4;overflow:hidden;border-radius:22px;background:var(--sable)}
+.log figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.log:hover figure img{transform:scale(1.04)}
+.log .ligne1{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--ligne);padding-bottom:12px}
+.log .prix{font:400 24px var(--serif);white-space:nowrap;color:var(--ocean)}
+.log .prix small{font:400 14px var(--sans);color:var(--doux)}
+.log p{color:var(--doux);font-size:16px}
+.log .lien{align-self:flex-start;margin-top:4px}
+.log.vedette{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;background:var(--sable);border-radius:32px;padding:40px}
+.log.vedette figure{aspect-ratio:16/11;border-radius:24px}
+.log.vedette h3{font-size:clamp(34px,4vw,48px)}
+.ruban{font-size:15px;font-weight:500;color:var(--soleil-f)}
+.compo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:10px 0 18px;border-top:1px solid var(--ligne);border-bottom:1px solid var(--ligne);padding:16px 0}
+.compo div{font-size:14px;color:var(--doux)}
+.compo b{display:block;font:400 40px var(--serif);color:var(--nuit);line-height:1}
+@media(max-width:1040px){.logements{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.logements{grid-template-columns:minmax(0,1fr)}.log.vedette{grid-template-columns:minmax(0,1fr);padding:24px;gap:28px}}
+
+/* Salle */
+.salle{background:var(--nuit);color:#DCEBF0;position:relative;overflow:hidden}
+.salle .soleil-raye{width:520px;left:-140px;bottom:-200px;opacity:.5}
+.salle .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center;position:relative}
+.salle h2{color:#fff}
+.salle .chapo{color:#A9C7D2}
+.salle .surtitre{color:var(--soleil)}
+.evts{list-style:none;padding:0;margin:36px 0 40px}
+.evts li{font:400 clamp(26px,3vw,36px) var(--serif);color:#fff;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;align-items:center}
+.evts li::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--soleil)}
+.photo-salle{margin:0;aspect-ratio:4/5;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.3);transform:rotate(1.5deg)}
+.photo-salle img{width:100%;height:100%;object-fit:cover}
+.photo-salle{position:relative}.photo-salle figcaption{position:absolute;right:14px;bottom:14px;background:rgba(10,45,59,.7);color:#fff;font-size:13px;border-radius:999px;padding:4px 12px}
+.photo-vide{aspect-ratio:4/5;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:40px;background:rgba(255,255,255,.05);color:#DCEBF0}
+.salle .tag{background:#FFD08A}
+
+/* Galerie */
+.defile{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;margin-top:52px;scrollbar-width:none}
+.defile::-webkit-scrollbar{display:none}
+.defile > *{flex:0 0 auto;scroll-snap-align:start;height:460px;border-radius:22px;overflow:hidden;position:relative;background:var(--sable);margin:0}
+.defile img,.defile video{height:100%;width:auto;object-fit:cover}
+.defile video{background:var(--nuit)}
+.defile figcaption{position:absolute;left:14px;bottom:14px;background:rgba(251,246,238,.94);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:500}
+.fleches{display:flex;gap:10px}
+.fleches button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--nuit);background:transparent;font-size:22px;cursor:pointer;color:var(--nuit);transition:background .2s,color .2s}
+.fleches button:hover{background:var(--nuit);color:#fff}
+@media(max-width:700px){.defile > *{height:340px}}
+
+/* Avis */
+.avis{position:relative;overflow:hidden;padding:110px 0;background:linear-gradient(180deg,var(--fond) 0%,#FCE7C7 100%)}
+.avis .soleil-raye{width:520px;right:-160px;top:-120px;opacity:.45}
+.avis .wrap{position:relative}
+.avis-tete{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:56px}
+.avis-tete h2{font-size:clamp(38px,4.6vw,58px)}
+.note-carte{background:var(--nuit);color:#DCEBF0;border-radius:28px;padding:28px 30px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center;box-shadow:0 24px 50px rgba(10,45,59,.22)}
+.note-carte .gros{font:400 84px/.85 var(--serif);color:#fff}
+.note-carte .etoiles{color:#FFC53D;font-size:22px;letter-spacing:3px;display:block}
+.note-carte small{font-size:14px;color:#A9C7D2}
+.barres{grid-column:1/-1;display:grid;gap:10px;margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14)}
+.barres div{display:grid;grid-template-columns:110px minmax(0,1fr) 34px;gap:12px;align-items:center;font-size:14px}
+.barres i{height:6px;border-radius:6px;background:rgba(255,255,255,.14);position:relative;overflow:hidden}
+.barres i::after{content:"";position:absolute;inset:0;width:var(--v);background:var(--soleil);border-radius:6px}
+.barres b{font-weight:500;color:#fff;text-align:right}
+.mur{columns:3 300px;column-gap:20px}
+.mot{break-inside:avoid;margin:0 0 20px;background:#fff;border-radius:24px;padding:26px 26px 22px;box-shadow:0 10px 30px rgba(10,45,59,.06);display:flex;flex-direction:column;gap:16px}
+.mot blockquote{margin:0;font-size:16.5px;line-height:1.6;color:var(--ink)}
+.mot blockquote::before{content:"“";display:block;font:400 56px/.5 var(--serif);color:var(--soleil);height:24px}
+.mot .etoiles{color:#F5A400;letter-spacing:2px;font-size:15px}
+.mot .qui{display:flex;align-items:center;gap:12px}
+.mot .ini{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:400 19px var(--serif);flex:none}
+.mot .nom{font-weight:500;font-size:15px;color:var(--nuit);line-height:1.3}
+.mot .ctx{font-size:13px;color:var(--doux)}
+.mot.vedette{background:var(--nuit)}
+.mot.vedette blockquote{font:400 23px/1.35 var(--serif);color:#fff}
+.mot.vedette .nom{color:#fff}.mot.vedette .ctx{color:#A9C7D2}
+.mot.chaud{background:var(--soleil)}
+.mot.chaud blockquote{font:400 21px/1.35 var(--serif);color:#2B1500}
+.mot.chaud blockquote::before{color:#fff}
+.mot.chaud .etoiles{color:#2B1500}.mot.chaud .ctx{color:#5A3200}.mot.chaud .nom{color:#2B1500}
+.mot.sable{background:var(--sable)}
+.mot.sable blockquote{font:400 21px/1.35 var(--serif);color:var(--nuit)}
+.avis-pied{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:16px}
+.avis-pied small{font-size:13px;color:var(--doux)}
+.mur.ferme .mot:nth-child(n+8){display:none}
+@media(max-width:860px){.avis-tete{grid-template-columns:minmax(0,1fr)}.note-carte .gros{font-size:68px}}
+
+/* Infos pratiques */
+.infos{background:#fff}
+.infos .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:80px}
+.regles{list-style:none;padding:0;margin:40px 0 0}
+.regles li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--ligne)}
+.regles li:last-child{border-bottom:1px solid var(--ligne)}
+.regles .h{font:400 32px var(--serif);color:var(--ocean);line-height:1}
+.regles b{display:block;font-weight:500;color:var(--nuit)}
+.regles span{color:var(--doux);font-size:15px}
+.equip{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;align-items:center}
+.equip span{border-radius:999px;padding:7px 16px;font-size:15px;background:var(--fond)}
+.infos h3{margin-bottom:8px}
+details{border-bottom:1px solid var(--ligne)}
+summary{cursor:pointer;list-style:none;padding:22px 48px 22px 0;font:400 22px/1.25 var(--serif);position:relative;color:var(--nuit)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:30px;width:14px;height:14px;border-right:1.5px solid var(--nuit);border-bottom:1.5px solid var(--nuit);transform:rotate(45deg);transition:transform .25s}
+details[open] summary::after{transform:rotate(-135deg);top:36px}
+details p{padding:0 0 22px;color:var(--doux);max-width:560px}
+
+/* Réserver */
+.reserver{background:var(--ocean);color:#fff;position:relative;overflow:hidden}
+.reserver .soleil-raye{width:560px;right:-180px;top:-220px;opacity:.35}
+.reserver .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:start;position:relative}
+.reserver h2{color:#fff}
+.reserver .chapo{color:#CFE5EC}
+.reserver .surtitre{color:#FFD08A}
+.etapes{list-style:none;padding:0;margin:40px 0 0;counter-reset:e}
+.etapes li{counter-increment:e;display:grid;grid-template-columns:56px minmax(0,1fr);align-items:baseline;padding:16px 0;border-top:1px solid rgba(255,255,255,.2);font-size:18px}
+.etapes li::before{content:counter(e);font:400 36px var(--serif);color:#FFD08A;line-height:1}
+.form{background:var(--fond);color:var(--ink);border-radius:30px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 30px 70px rgba(5,25,35,.3)}
+.form .pleine{grid-column:1/-1}
+.total{grid-column:1/-1;border-top:1px solid var(--ligne);border-bottom:1px solid var(--ligne);padding:16px 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.total b{font:400 38px var(--serif);color:var(--nuit)}
+.total small{color:var(--doux);font-size:14px}
+.form .btn{grid-column:1/-1;min-height:58px}
+.note{grid-column:1/-1;font-size:14px;color:var(--doux)}
+@media(max-width:600px){.form{grid-template-columns:minmax(0,1fr);padding:24px}}
+
+/* Accès */
+.acces .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center}
+.coord{margin:36px 0}
+.coord div{padding:16px 0;border-top:1px solid var(--ligne)}
+.coord div:last-child{border-bottom:1px solid var(--ligne)}
+.coord small{display:block;font-size:14px;color:var(--doux)}
+.coord a,.coord strong{font:400 24px var(--serif);text-decoration:none;color:var(--nuit)}
+.carte{position:relative;min-height:480px;border-radius:28px;overflow:hidden;background:
+  radial-gradient(circle at 28% 72%,#D5E8CC 0 70px,transparent 71px),
+  radial-gradient(circle at 78% 30%,#C6E3EC 0 90px,transparent 91px),
+  repeating-linear-gradient(0deg,transparent 0 52px,rgba(10,45,59,.06) 52px 54px),
+  repeating-linear-gradient(90deg,transparent 0 52px,rgba(10,45,59,.06) 52px 54px),var(--sable)}
+.carte iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.carte .centre{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:40px 24px 24px}
+.pin{width:62px;height:62px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--soleil-f);display:grid;place-items:center;box-shadow:0 12px 24px rgba(217,118,26,.4)}
+.pin span{transform:rotate(45deg);width:20px;height:20px;border-radius:50%;background:#fff}
+.carte .bulle{background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 12px 30px rgba(10,45,59,.14);max-width:330px}
+.carte .bulle b{font:400 24px var(--serif);color:var(--nuit);font-weight:400}
+.carte .bulle p{font-size:14px;color:var(--doux)}
+
+/* Annonce */
+.annonce{background:var(--nuit);color:#fff;font-size:14px;text-align:center;height:38px;overflow:hidden;position:relative}
+.annonce p{margin:0;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 16px;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.annonce p.on{opacity:1;transform:none}
+.annonce b{color:#FFD08A;font-weight:500}
+@media(max-width:600px){.annonce{font-size:12.5px}}
+/* Note hero */
+.note-lien{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--nuit);text-decoration:none;margin-bottom:18px}
+.note-lien .etoiles{color:#F5A400;letter-spacing:2px;font-size:17px}
+.note-lien u{text-underline-offset:3px}
+.avantages{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.avantages li{display:flex;align-items:center;gap:9px;font-size:16px;font-weight:500;color:var(--nuit)}
+.avantages svg{width:22px;height:22px;color:var(--soleil-f);flex:none}
+.rassure{font-size:14px;color:var(--doux);margin-top:14px}
+/* Bande atouts */
+.atouts{padding:56px 0 0}
+.atouts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.atouts div{border-left:2px solid var(--soleil);padding:4px 0 4px 18px}
+.atouts b{display:block;font:400 clamp(26px,2.6vw,34px)/1.1 var(--serif);color:var(--nuit)}
+.atouts span{font-size:15px;color:var(--doux)}
+@media(max-width:860px){.atouts .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}}
+.cta-ligne{display:flex;align-items:center;justify-content:center;gap:14px 22px;flex-wrap:wrap;margin-top:48px;text-align:center}
+.cta-ligne p{margin:0;font:400 24px var(--serif);color:var(--nuit)}
+/* Barre collante */
+.collante{position:fixed;left:50%;bottom:20px;z-index:35;transform:translate(-50%,140%);transition:transform .45s cubic-bezier(.2,.8,.2,1);background:#fff;border-radius:999px;box-shadow:0 18px 44px rgba(10,45,59,.22);padding:8px 8px 8px 24px;display:flex;align-items:center;gap:20px;white-space:nowrap}
+.collante.on{transform:translate(-50%,0)}
+.collante span{font-size:15px;color:var(--doux)}
+.collante b{font:400 21px var(--serif);color:var(--nuit);font-weight:400}
+.collante .etoiles{color:#F5A400}
+@media(max-width:860px){.collante{display:none}}
+.mobile{transition:transform .4s}
+.mobile.cache{transform:translateY(110%)}
+
+/* Pied */
+footer{background:var(--nuit);color:#B8CFD7;padding:80px 0 110px}
+.pied{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr));gap:40px}
+.pied .grand{font:400 clamp(34px,4vw,52px)/1.05 var(--serif);color:#fff;max-width:520px}
+.pied .grand em{color:#FFD08A}
+.pied b{display:block;color:#fff;font-weight:500;margin-bottom:12px}
+.pied nav{display:grid;gap:8px;font-size:15px;align-content:start}
+.pied nav a{text-decoration:none}
+.pied nav a:hover{color:#fff}
+.bas{border-top:1px solid rgba(255,255,255,.14);margin-top:56px;padding-top:22px;font-size:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.bas img{width:44px;height:44px}
+@media(max-width:860px){.pied{grid-template-columns:minmax(0,1fr)}}
+
+/* WhatsApp + barre mobile */
+.wa-flot{position:fixed;right:24px;bottom:24px;z-index:40;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 28px rgba(0,0,0,.22);transition:transform .25s}
+.wa-flot:hover{transform:scale(1.06)}
+.mobile{display:none}
+@media(max-width:860px){
+  section{padding:76px 0}
+  .hero{padding:44px 0 110px}
+  .hero .wrap,.salle .wrap,.infos .wrap,.reserver .wrap,.acces .wrap{grid-template-columns:minmax(0,1fr);gap:44px}
+  .fond-photos{height:440px}
+  .wa-flot{display:none}
+  .mobile{display:grid;grid-template-columns:1fr 1.5fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(251,246,238,.96);backdrop-filter:blur(10px);padding:10px 16px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--ligne)}
+  .mobile .btn{min-height:50px;padding:0 12px}
+}
+
+/* ===== Charte unifiée : crème + blanc, texte nuit, un seul accent soleil ===== */
+:root{--accent:#E08A1E;--accent-t:#B4610C}
+.surtitre,.reserver .surtitre,.salle .surtitre{color:var(--accent-t)}
+.hero h1 em,h1 em,h2 em,.pied .grand em{color:var(--accent-t)}
+.btn.plein{background:var(--soleil);color:#2B1500}.btn.plein:hover{background:#F7AE52}
+.log .prix,.regles .h{color:var(--nuit)}
+.annonce{background:var(--sable);color:var(--nuit)}.annonce b{color:var(--accent-t)}
+/* sections claires, alternance crème / blanc */
+.salle{background:#fff;color:var(--ink)}
+.salle h2{color:var(--nuit)}.salle .chapo{color:var(--doux)}
+.evts li{color:var(--nuit);border-bottom:1px solid var(--ligne)}
+.photo-salle{box-shadow:0 24px 50px rgba(10,45,59,.14)}
+.photo-salle figcaption{background:rgba(255,255,255,.9);color:var(--nuit)}
+.reserver{background:#fff;color:var(--ink)}
+.reserver h2{color:var(--nuit)}.reserver .chapo{color:var(--doux)}
+.etapes li{border-top:1px solid var(--ligne)}
+.etapes li::before{color:var(--accent-t)}
+.form{background:var(--fond);box-shadow:none;border:1px solid var(--ligne)}
+.infos{background:var(--fond)}
+footer{background:var(--sable);color:var(--doux)}
+.pied .grand{color:var(--nuit)}.pied b{color:var(--nuit)}.pied nav a:hover{color:var(--nuit)}
+.bas{border-top:1px solid var(--ligne)}
+/* ===== Bannière ===== */
+.hero{padding:0;background:var(--fond);min-height:min(88vh,860px);display:flex;align-items:center;position:relative;overflow:hidden}
+.hero-photo{position:absolute;inset:0}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:65% 50%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,246,238,.97) 0%,rgba(251,246,238,.9) 34%,rgba(251,246,238,.35) 56%,rgba(251,246,238,0) 72%)}
+.hero-texte{position:relative;z-index:2;width:100%;padding-top:72px;padding-bottom:140px}
+.hero-bloc{max-width:600px}
+.hero h1{font-size:clamp(46px,6.2vw,88px)}
+.hero .chapo{font-size:19px;margin-top:22px;color:#3E4C51}
+.hero-prix{position:absolute;right:40px;top:40px;z-index:2;background:#fff;border-radius:999px;padding:10px 20px;font-size:15px;color:var(--doux);box-shadow:0 14px 34px rgba(10,45,59,.16)}
+.hero-prix b{font:400 22px var(--serif);color:var(--nuit);margin:0 4px}
+.note-lien{background:rgba(255,255,255,.75);border-radius:999px;padding:6px 14px 6px 12px}
+/* ===== Avis : une seule couleur ===== */
+.avis{background:#fff}
+.note-carte{background:var(--fond);color:var(--ink);box-shadow:none;border:1px solid var(--ligne)}
+.note-carte .gros{color:var(--nuit)}.note-carte small{color:var(--doux)}
+.note-carte .etoiles{color:#F5A400}
+.barres{border-top:1px solid var(--ligne)}
+.barres i{background:rgba(10,45,59,.1)}.barres i::after{background:var(--accent)}
+.barres b{color:var(--nuit)}
+.mot{background:var(--fond);box-shadow:none;border:1px solid var(--ligne)}
+.mot blockquote::before{color:var(--accent)}
+.mot .ini{background:var(--sable);color:var(--nuit)}
+/* ===== Mobile ===== */
+@media(max-width:860px){
+  section{padding:64px 0}
+  .hero{display:block;min-height:0;padding:0}
+  .hero-photo{position:relative;height:min(36vh,300px);margin:0}
+  .hero-photo::after{background:linear-gradient(180deg,rgba(251,246,238,0) 60%,rgba(251,246,238,1) 100%)}
+  .hero-photo img{object-position:60% 50%}
+  .hero-prix{right:16px;top:auto;bottom:24px;padding:7px 14px;font-size:13px}
+  .hero-prix b{font-size:18px}
+  .hero-texte{padding-top:4px;padding-bottom:96px}
+  .hero h1{font-size:clamp(38px,11vw,52px)}
+  .hero .chapo{font-size:16.5px;margin-top:14px}
+  .note-lien{font-size:14px;margin-bottom:12px;padding:0;background:none}
+  .avantages{margin-top:18px;gap:8px 16px}.avantages li{font-size:14.5px}
+  .hero .actions{margin-top:22px}
+  .hero .actions .btn{flex:1 1 100%}
+  .rassure{font-size:13px}
+  .atouts{padding-top:40px}
+  .atouts b{font-size:24px}
+  .logements{gap:40px;margin-top:40px}
+  .log.vedette{padding:22px}
+  .mur{columns:1}
+  .mur.ferme .mot:nth-child(n+5){display:none}
+  .note-carte .gros{font-size:60px}
+  .avis{padding:64px 0}
+  .avis-tete{margin-bottom:32px;gap:28px}
+  .cta-ligne{margin-top:32px}
+  .cta-ligne .btn{flex:1 1 100%}
+  h2{font-size:clamp(32px,9vw,42px)}
+  .photo-salle{transform:none}
+  footer{padding:56px 0 100px}
+}
+
+/* ===== Avis en carrousel ===== */
+.carrousel{position:relative}
+.mur{columns:auto;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0;padding:4px 2px 8px;scrollbar-width:none;overscroll-behavior-x:contain}
+.mur::-webkit-scrollbar{display:none}
+.mur .mot{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;margin:0}
+.mur .mot blockquote{flex:1}
+.mur.ferme .mot:nth-child(n+5),.mur.ferme .mot:nth-child(n+8){display:flex}
+.fl{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:46px;height:46px;border-radius:50%;border:1px solid var(--ligne);background:#fff;color:var(--nuit);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 20px rgba(10,45,59,.1);transition:opacity .2s,background .2s}
+.fl:hover{background:var(--fond)}
+.fl:disabled{opacity:0;pointer-events:none}
+.fl.prec{left:-23px}.fl.suiv{right:-23px}
+.points{display:flex;justify-content:center;gap:6px;margin-top:20px}
+.points i{width:6px;height:6px;border-radius:6px;background:rgba(10,45,59,.18);transition:width .25s,background .25s}
+.points i.on{width:20px;background:var(--accent)}
+@media(max-width:1040px){.mur .mot{flex-basis:calc((100% - 20px)/2)}}
+@media(max-width:700px){.mur .mot{flex-basis:86%}.fl{display:none}.mur{margin:0 -24px;padding:4px 24px 8px;scroll-padding:0 24px}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ico-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></symbol>
+  <symbol id="soleil" viewBox="0 0 400 400">
+    <defs><clipPath id="disque"><circle cx="200" cy="200" r="190"/></clipPath></defs>
+    <g clip-path="url(#disque)" fill="currentColor">
+      <rect x="0" y="10" width="400" height="120"/>
+      <rect x="0" y="146" width="400" height="34"/><rect x="0" y="194" width="400" height="26"/>
+      <rect x="0" y="232" width="400" height="20"/><rect x="0" y="264" width="400" height="14"/>
+      <rect x="0" y="290" width="400" height="10"/><rect x="0" y="312" width="400" height="7"/>
+      <rect x="0" y="331" width="400" height="5"/><rect x="0" y="348" width="400" height="3"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="annonce js-annonce" aria-live="polite">
+  <p class="on"><b>★ 4,9/5</b> sur Google · 13 avis clients</p>
+  <p>Wi-Fi, climatisation et eau chaude dans les logements</p>
+  <p>Réservation directe sur WhatsApp, <b>sans intermédiaire</b></p>
+  <p>Mariages et réceptions : <b>salle et logements sur place</b></p>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="marque" href="#accueil"><img src="img/emblem.png" alt="" width="46" height="46"><span>Nivada Suites</span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#logements">Logements</a>
+      <a href="#salle">Événements</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#infos">Infos pratiques</a>
+      <a href="#acces">Accès</a>
+    </nav>
+    <a class="tel" href="tel:+2290152640303">+229 01 52 64 03 03</a>
+    <a class="btn plein" href="#reserver">Réserver</a>
+  </div>
+</header>
+
+<main>
+<section id="accueil" class="hero">
+  <div class="hero-photo">
+    <img src="img/hero.jpg" alt="Salon baigné de soleil, ouvert sur le jardin" fetchpriority="high">
+    <span class="hero-prix">Dès <b>20 000 F</b> la nuit</span>
+  </div>
+  <div class="wrap hero-texte">
+    <div class="hero-bloc">
+      <a class="note-lien" href="#avis"><span class="etoiles" aria-hidden="true">★★★★★</span><span><b>4,9</b> basé sur <u>13 avis Google</u></span></a>
+      <h1>Comme à la maison. <em>Le soleil en plus.</em></h1>
+      <p class="chapo">Studios, chambres-salon et suites meublés dans le calme de Ouando, à Porto-Novo. Une nuit, une semaine ou un mois : réservé en deux minutes sur WhatsApp.</p>
+      <ul class="avantages">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg>Wi-Fi rapide</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4 6l16 12M20 6 4 18"/><path d="m9 3 3 3 3-3M9 21l3-3 3 3"/></svg>Climatisation</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Calme et sécurisé</li>
+      </ul>
+      <div class="actions">
+        <a class="btn soleil" href="#logements">Voir les logements et tarifs</a>
+        <a class="btn trait js-wa" href="https://wa.me/2290152640303" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ico-wa"/></svg>Écrire sur WhatsApp</a>
+      </div>
+      <p class="rassure">Sans compte ni frais de réservation · Confirmation directe par la résidence</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap barre">
+  <form class="carte-res" aria-label="Préparer une réservation">
+    <div class="champ"><label for="b-log">Logement</label><select id="b-log" class="js-log"></select></div>
+    <div class="champ"><label for="b-arr">Arrivée</label><input id="b-arr" type="date" class="js-arr"></div>
+    <div class="champ"><label for="b-dep">Départ</label><input id="b-dep" type="date" class="js-dep"></div>
+    <div class="champ"><label for="b-pers">Personnes</label><input id="b-pers" type="number" min="1" max="12" value="2" class="js-pers" inputmode="numeric"></div>
+    <a class="btn wa js-envoi" href="https://wa.me/2290152640303" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ico-wa"/></svg>Réserver</a>
+    <div class="resume js-resume" aria-live="polite"></div>
+  </form>
+</div>
+
+<div class="atouts" aria-label="La résidence en bref">
+  <div class="wrap">
+    <div><b>Dès 20 000 F</b><span>la nuit, tarifs officiels</span></div>
+    <div><b>5 logements</b><span>du studio à la suite familiale</span></div>
+    <div><b>4,9 / 5</b><span>moyenne de 13 avis Google</span></div>
+    <div><b>Salle de réception</b><span>mariages, conférences, fêtes</span></div>
+  </div>
+</div>
+
+<section id="logements">
+  <div class="wrap">
+    <div class="tete">
+      <div>
+        <div class="surtitre">Nos logements</div>
+        <h2>Du studio à la suite,<br><em>choisissez votre espace</em></h2>
+      </div>
+      <p class="chapo" style="max-width:420px">Tous nos logements sont meublés, climatisés et connectés. Tarifs officiels par nuit, électricité SBEE en plus.</p>
+    </div>
+    <div class="logements">
+      <article class="log">
+        <figure><img src="img/studio.jpg" alt="Lit du studio" loading="lazy"></figure>
+        <div class="ligne1"><h3>Studio plus couloir</h3><span class="prix">20 000 F <small>/ nuit</small></span></div>
+        <p>Votre pied-à-terre pour un séjour seul ou à deux : un grand lit, le calme et l'essentiel à portée de main.</p>
+        <a class="lien" href="#reserver" data-pick="0">Réserver ce logement</a>
+      </article>
+      <article class="log">
+        <figure><img src="img/salon.jpg" alt="Salon d'une chambre-salon" loading="lazy"></figure>
+        <div class="ligne1"><h3>Chambre-salon</h3><span class="prix">25 000 F <small>/ nuit</small></span></div>
+        <p>Une chambre et un vrai salon en cuir pour vous détendre, travailler ou recevoir sans sortir de chez vous.</p>
+        <a class="lien" href="#reserver" data-pick="1">Réserver ce logement</a>
+      </article>
+      <article class="log">
+        <figure><img src="img/suite.jpg" alt="Chambre de la chambre-salon suite" loading="lazy"></figure>
+        <div class="ligne1"><h3>Chambre-salon suite</h3><span class="prix">35 000 F <small>/ nuit</small></span></div>
+        <p>Plus d'espace et une déco soignée, pour un séjour qui ressemble à des vacances.</p>
+        <a class="lien" href="#reserver" data-pick="2">Réserver ce logement</a>
+      </article>
+      <article class="log">
+        <figure><img src="img/deux-chambres.jpg" alt="Chambre du logement deux chambres-salon" loading="lazy"></figure>
+        <div class="ligne1"><h3>Deux chambres-salon</h3><span class="prix">45 000 F <small>/ nuit</small></span></div>
+        <p>Deux chambres et un salon : chacun son coin, et un espace commun pour se retrouver. Idéal en famille ou entre amis.</p>
+        <a class="lien" href="#reserver" data-pick="3">Réserver ce logement</a>
+      </article>
+      <article class="log" style="justify-content:center">
+        <div style="background:var(--sable);color:var(--ink);border-radius:22px;aspect-ratio:4/3.4;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:36px 30px">
+          <p style="font:400 30px/1.15 var(--serif);color:var(--nuit)">Une question avant de réserver ?</p>
+          <p style="color:var(--doux);font-size:16px">La résidence répond directement sur WhatsApp.</p>
+          <a class="btn wa js-wa" href="https://wa.me/2290152640303" target="_blank" rel="noopener" style="align-self:flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ico-wa"/></svg>Poser ma question</a>
+        </div>
+      </article>
+      <article class="log vedette">
+        <figure><img src="img/suite-3.jpg" alt="Chambre de la suite de 3 chambres" loading="lazy"></figure>
+        <div>
+          <span class="ruban">Pour les familles et les groupes</span>
+          <h3 style="margin-top:10px">Suite de 3 chambres</h3>
+          <p class="chapo" style="font-size:17px">Notre logement le plus complet : toute la famille sous le même toit, avec assez de place pour que chacun respire.</p>
+          <div class="compo"><div><b>3</b>chambres</div><div><b>2</b>salons</div><div><b>3</b>douches</div><div><b>2</b>cuisines</div></div>
+          <div class="actions" style="margin-top:0"><span class="prix" style="font:400 34px var(--serif);color:var(--nuit)">70 000 F <small style="font:400 15px var(--sans);color:var(--doux)">/ nuit</small></span><a class="btn plein" href="#reserver" data-pick="4">Réserver la suite</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="salle" class="salle">
+  <div class="wrap">
+    <div>
+      <div class="surtitre">Salle de manifestations</div>
+      <h2>Vos grands moments. <em>Vos invités logés sur place.</em></h2>
+      <p class="chapo">Une salle pour la fête, des logements pour la nuit : vos proches venus de loin dorment à quelques pas, et personne ne reprend la route après la soirée.</p>
+      <ul class="evts"><li>Mariages</li><li>Conférences</li><li>Grandes réceptions</li><li>Anniversaires</li></ul>
+      <a class="btn soleil js-salle" href="https://wa.me/2290152640303" target="_blank" rel="noopener">Demander le tarif de la salle</a>
+    </div>
+    <figure class="photo-salle"><img src="img/salle.jpg" alt="Salle de manifestations décorée pour une réception" loading="lazy"><figcaption>Photo d'illustration</figcaption></figure>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <div class="tete">
+      <div><div class="surtitre">Galerie</div><h2>Entrez, <em>installez-vous</em></h2><p style="font-size:13px;color:var(--doux);margin-top:8px">Maquette : photos retouchées ou d'illustration, remplacées par les photos officielles de la résidence.</p></div>
+      <div class="fleches"><button type="button" class="js-prec" aria-label="Photo précédente">←</button><button type="button" class="js-suiv" aria-label="Photo suivante">→</button></div>
+    </div>
+    <div class="defile js-defile" tabindex="0" aria-label="Galerie photo">
+      <figure><img src="img/facade.jpg" alt="Façade et enseigne de la résidence" loading="lazy"><figcaption>La façade</figcaption></figure>
+      <figure><img src="img/salon.jpg" alt="Salon avec canapé et table basse" loading="lazy"><figcaption>Salon</figcaption></figure>
+      <figure><img src="img/suite.jpg" alt="Chambre avec lit double" loading="lazy"><figcaption>Chambre-salon suite</figcaption></figure>
+      <figure><video controls playsinline preload="metadata" poster="img/facade-2.jpg"><source src="img/video.mp4" type="video/mp4"></video><figcaption>Vidéo de présentation</figcaption></figure>
+      <figure><img src="img/deux-chambres.jpg" alt="Chambre avec tableau" loading="lazy"><figcaption>Deux chambres-salon</figcaption></figure>
+      <figure><img src="img/studio.jpg" alt="Lit du studio" loading="lazy"><figcaption>Studio</figcaption></figure>
+      <figure><img src="img/cuisine.jpg" alt="Cuisine équipée" loading="lazy"><figcaption>Cuisine équipée</figcaption></figure>
+      <figure><img src="img/suite-3.jpg" alt="Chambre de la suite" loading="lazy"><figcaption>Suite de 3 chambres</figcaption></figure>
+    </div>
+  </div>
+  <div class="wrap"><div class="cta-ligne"><p>Envie d'y être déjà ?</p><a class="btn plein" href="#reserver">Réserver mon séjour</a></div></div>
+</section>
+
+<section class="avis" id="avis">
+  <div class="wrap">
+    <div class="avis-tete">
+      <div>
+        <div class="surtitre">Avis clients</div>
+        <h2>Ceux qui sont venus en parlent mieux que nous</h2>
+      </div>
+      <div class="note-carte">
+        <span class="gros">4,9</span>
+        <div><span class="etoiles" aria-label="5 étoiles sur 5">★★★★★</span><small>Moyenne de 13 avis Google</small></div>
+        <div class="barres">
+          <div><span>Emplacement</span><i style="--v:100%"></i><b>5,0</b></div>
+          <div><span>Chambres</span><i style="--v:98%"></i><b>4,9</b></div>
+          <div><span>Service</span><i style="--v:92%"></i><b>4,6</b></div>
+        </div>
+      </div>
+    </div>
+    <div class="carrousel">
+      <button type="button" class="fl prec js-avis-prec" aria-label="Avis précédents"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <div class="mur js-avis" tabindex="0" aria-label="Avis clients, faites défiler"></div>
+      <button type="button" class="fl suiv js-avis-suiv" aria-label="Avis suivants"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+    <div class="points js-points" aria-hidden="true"></div>
+    <div class="avis-pied">
+      <small>Avis publiés sur Google Maps (extraits, fautes de frappe corrigées).</small>
+      <a class="btn plein" href="#reserver">Réserver à mon tour</a>
+    </div>
+  </div>
+</section>
+
+<section id="infos" class="infos">
+  <div class="wrap">
+    <div>
+      <div class="surtitre">Infos pratiques</div>
+      <h2>Tout savoir <em>avant d'arriver</em></h2>
+      <ul class="regles">
+        <li><span class="h">12 h</span><div><b>Arrivée et départ</b><span>Entrée à 12 h, départ à 12 h le lendemain de la dernière nuit.</span></div></li>
+        <li><span class="h">100 %</span><div><b>Paiement avant l'entrée</b><span>Le séjour est réglé en totalité avant l'entrée. Aucun séjour à crédit.</span></div></li>
+        <li><span class="h">SBEE</span><div><b>Électricité en plus</b><span>La consommation d'électricité est facturée en plus de l'hébergement.</span></div></li>
+      </ul>
+      <div class="equip"><span>Wi-Fi</span><span>Climatisation</span><span>Eau chaude</span><span>Cuisine équipée</span><span>Salon privé</span><span>Restaurant</span><span>Sécurité</span></div>
+    </div>
+    <div>
+      <h3>Questions fréquentes</h3>
+      <details name="faq"><summary>Comment réserver ?</summary><p>Choisissez votre logement et vos dates dans le formulaire, puis envoyez la demande sur WhatsApp. La résidence vous confirme la disponibilité et les modalités de paiement.</p></details>
+      <details name="faq"><summary>Où se trouve la résidence ?</summary><p>Dans le quartier Ouando à Porto-Novo, non loin du boulevard du Cinquantenaire. Le plan et l'itinéraire sont plus bas.</p></details>
+      <details name="faq"><summary>Le prix comprend-il l'électricité ?</summary><p>Non. L'électricité SBEE est facturée en plus du prix de la nuit.</p></details>
+      <details name="faq"><summary>Peut-on loger les invités d'un mariage ou d'une fête ?</summary><p>Oui. La résidence a une salle de manifestations et des logements sur place. Demandez le tarif de la salle et des logements sur WhatsApp.</p></details>
+      <details name="faq"><summary>Combien de temps depuis l'aéroport de Cotonou ?</summary><p>Comptez environ 50 minutes en voiture, selon la circulation. Envoyez-nous votre heure d'arrivée sur WhatsApp, on vous guide jusqu'à la résidence.</p></details>
+          <div class="actions"><a class="btn wa js-wa" href="https://wa.me/2290152640303" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ico-wa"/></svg>Une autre question ? Écrivez-nous</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="reserver" class="reserver">
+  <div class="wrap">
+    <div>
+      <div class="surtitre">Réservation</div>
+      <h2>Votre séjour, <em>réservé en deux minutes</em></h2>
+      <p class="chapo">Pas de compte à créer. Votre demande arrive chez la résidence sur WhatsApp, déjà remplie.</p>
+      <ol class="etapes">
+        <li>Choisissez votre logement et vos dates</li>
+        <li>Vérifiez le total estimé de votre séjour</li>
+        <li>Envoyez sur WhatsApp, la résidence vous confirme</li>
+      </ol>
+    </div>
+    <form class="form" aria-label="Demande de réservation">
+      <div class="pleine"><label for="f-log">Logement</label><select id="f-log" class="js-log"></select></div>
+      <div><label for="f-arr">Arrivée</label><input id="f-arr" type="date" class="js-arr"></div>
+      <div><label for="f-dep">Départ</label><input id="f-dep" type="date" class="js-dep"></div>
+      <div><label for="f-pers">Personnes</label><input id="f-pers" type="number" min="1" max="12" value="2" class="js-pers" inputmode="numeric"></div>
+      <div><label for="f-nom">Nom et prénom</label><input id="f-nom" type="text" autocomplete="name" class="js-nom"></div>
+      <div class="pleine"><label for="f-msg">Message (facultatif)</label><textarea id="f-msg" class="js-msg" placeholder="Heure d'arrivée, besoin particulier…"></textarea></div>
+      <div class="total"><span><small>Total estimé</small><br><b class="js-total">0 F</b></span><small class="js-detail">Choisissez vos dates</small></div>
+      <a class="btn wa js-envoi" href="https://wa.me/2290152640303" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ico-wa"/></svg>Envoyer ma demande sur WhatsApp</a>
+      <p class="note">Total indicatif, hors électricité SBEE. La réservation est confirmée par la résidence.</p>
+    </form>
+  </div>
+</section>
+
+<section id="acces" class="acces">
+  <div class="wrap">
+    <div>
+      <div class="surtitre">Accès</div>
+      <h2>Venir à <em>Nivada Suites</em></h2>
+      <p class="chapo">Quartier Ouando, non loin du boulevard du Cinquantenaire, à Porto-Novo. Environ 50 minutes de route depuis l'aéroport de Cotonou.</p>
+      <div class="coord">
+        <div><small>Téléphone et WhatsApp</small><a href="tel:+2290152640303">+229 01 52 64 03 03</a></div>
+      </div>
+      <div class="actions" style="margin-top:0">
+        <a class="btn plein" href="https://www.google.com/maps/dir/?api=1&amp;destination=6.5078875,2.6046476&amp;travelmode=driving" target="_blank" rel="noopener">Itinéraire</a>
+        <a class="lien" href="https://www.google.com/maps/place/Nivadasuites/@6.5078875,2.6046476,17z/data=!3m1!4b1!4m9!3m8!1s0x103b510010968893:0x69ed2549830e6437!5m2!4m1!1i2!8m2!3d6.5078875!4d2.6046476!16s%2Fg%2F11z0f9xmpg" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
+      </div>
+    </div>
+    <div class="carte js-carte">
+      <div class="centre">
+        <div class="pin"><span></span></div>
+        <div class="bulle"><b>Nivada Suites</b><p>Ouando, Porto-Novo · environ 50 min de l'aéroport de Cotonou</p><a class="lien" href="https://www.google.com/maps/place/Nivadasuites/@6.5078875,2.6046476,17z/data=!3m1!4b1!4m9!3m8!1s0x103b510010968893:0x69ed2549830e6437!5m2!4m1!1i2!8m2!3d6.5078875!4d2.6046476!16s%2Fg%2F11z0f9xmpg" target="_blank" rel="noopener" style="font-size:14px;display:inline-block;margin-top:8px">Voir sur Google Maps</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="pied">
+      <div><p class="grand">À bientôt sous le <em>soleil</em> de Porto-Novo.</p><a class="btn soleil" href="#reserver" style="margin-top:28px">Réserver mon séjour</a></div>
+      <nav aria-label="La résidence"><b>La résidence</b><a href="#logements">Logements et tarifs</a><a href="#salle">Salle de manifestations</a><a href="#galerie">Galerie</a></nav>
+      <nav aria-label="Infos"><b>Infos</b><a href="#infos">Conditions de séjour</a><a href="#reserver">Réservation</a><a href="#acces">Accès et contact</a></nav>
+    </div>
+    <div class="bas"><img src="img/emblem.png" alt="Logo NIVADA SUITES"><span>© 2026 Résidence NIVADA SUITES · Porto-Novo, Bénin</span></div>
+  </div>
+</footer>
+
+<a class="wa-flot js-wa" href="https://wa.me/2290152640303" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><use href="#ico-wa"/></svg></a>
+<div class="collante js-collante" aria-hidden="true">
+  <span><b>Dès 20 000 F</b> la nuit</span><span><span class="etoiles">★</span> 4,9 · 13 avis Google</span>
+  <a class="btn soleil" href="#reserver" tabindex="-1">Réserver</a>
+</div>
+<div class="mobile cache js-mobile">
+  <a class="btn trait" href="tel:+2290152640303">Appeler</a>
+  <a class="btn soleil" href="#reserver">Réserver</a>
+</div>
+
+<script>
+{
+  const WA = '2290152640303';
+  const LOGS = [
+    ['Studio plus couloir', 20000],
+    ['Chambre-salon', 25000],
+    ['Chambre-salon suite', 35000],
+    ['Deux chambres-salon', 45000],
+    ['Suite de 3 chambres', 70000]
+  ];
+  const fmt = n => n.toLocaleString('fr-FR').replace(/ | /g, ' ') + ' F';
+  const pad = n => String(n).padStart(2, '0');
+  const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  const parse = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+  const fr = s => s ? s.split('-').reverse().join('/') : '';
+  const all = sel => [...document.querySelectorAll(sel)];
+
+  const today = new Date();
+  const demain = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1);
+  const state = { log: 1, arr: iso(today), dep: iso(demain), pers: 2 };
+
+  all('.js-log').forEach(s => { s.innerHTML = LOGS.map((l, i) => '<option value="' + i + '">' + l[0] + ' · ' + fmt(l[1]) + '</option>').join(''); });
+
+  const nuits = () => (!state.arr || !state.dep) ? 0 : Math.round((parse(state.dep) - parse(state.arr)) / 86400000);
+  const s = n => n > 1 ? 's' : '';
+
+  function message() {
+    const l = LOGS[state.log], n = nuits();
+    const nom = (document.querySelector('.js-nom') || {}).value || '';
+    const msg = (document.querySelector('.js-msg') || {}).value || '';
+    let t = 'Bonjour NIVADA SUITES, je souhaite réserver :\n'
+      + '• Logement : ' + l[0] + ' (' + fmt(l[1]) + ' / nuit)\n'
+      + '• Arrivée : ' + fr(state.arr) + '\n• Départ : ' + fr(state.dep) + '\n'
+      + '• Personnes : ' + state.pers + '\n';
+    if (n > 0) t += '• ' + n + ' nuit' + s(n) + ', total estimé : ' + fmt(n * l[1]) + ' (hors électricité SBEE)\n';
+    if (nom.trim()) t += '• Nom : ' + nom.trim() + '\n';
+    if (msg.trim()) t += '• Message : ' + msg.trim() + '\n';
+    return t + 'Merci de me confirmer la disponibilité.';
+  }
+
+  function render() {
+    all('.js-log').forEach(e => e.value = state.log);
+    all('.js-arr').forEach(e => { e.value = state.arr; e.min = iso(today); });
+    all('.js-dep').forEach(e => { e.value = state.dep; e.min = state.arr || iso(today); });
+    all('.js-pers').forEach(e => e.value = state.pers);
+    const n = nuits(), prix = LOGS[state.log][1], ok = n > 0;
+    all('.js-resume').forEach(e => {
+      e.innerHTML = ok
+        ? '<span>' + n + ' nuit' + s(n) + ' · ' + LOGS[state.log][0] + '</span><span>Total estimé <b>' + fmt(n * prix) + '</b></span><span>Hors électricité SBEE, confirmé par la résidence</span>'
+        : '<span class="err">La date de départ doit être après la date d\'arrivée.</span>';
+    });
+    all('.js-total').forEach(e => e.textContent = ok ? fmt(n * prix) : '0 F');
+    all('.js-detail').forEach(e => e.textContent = ok ? n + ' nuit' + s(n) + ' × ' + fmt(prix) : 'Choisissez vos dates');
+    const href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(message());
+    all('.js-envoi').forEach(a => { a.href = href; a.setAttribute('aria-disabled', ok ? 'false' : 'true'); a.style.opacity = ok ? '1' : '.5'; });
+  }
+
+  document.addEventListener('input', e => {
+    const c = e.target.classList;
+    if (c.contains('js-log')) state.log = +e.target.value;
+    else if (c.contains('js-arr')) { state.arr = e.target.value; if (state.arr && state.dep <= state.arr) { const d = parse(state.arr); d.setDate(d.getDate() + 1); state.dep = iso(d); } }
+    else if (c.contains('js-dep')) state.dep = e.target.value;
+    else if (c.contains('js-pers')) state.pers = Math.max(1, +e.target.value || 1);
+    else if (!c.contains('js-nom') && !c.contains('js-msg')) return;
+    render();
+  });
+  document.addEventListener('change', e => { if (e.target.matches('select.js-log')) { state.log = +e.target.value; render(); } });
+  all('.js-envoi').forEach(a => a.addEventListener('click', e => { if (nuits() <= 0) e.preventDefault(); }));
+  all('form').forEach(f => f.addEventListener('submit', e => e.preventDefault()));
+  all('[data-pick]').forEach(a => a.addEventListener('click', () => { state.log = +a.dataset.pick; render(); }));
+
+  const salle = document.querySelector('.js-salle');
+  if (salle) salle.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Bonjour NIVADA SUITES, je voudrais connaître le tarif de la salle de manifestations pour un événement.');
+  all('.js-wa').forEach(a => a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Bonjour NIVADA SUITES, je voudrais des informations sur vos logements.'));
+
+  const def = document.querySelector('.js-defile');
+  const pas = d => def.scrollBy({ left: d * def.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  document.querySelector('.js-prec').addEventListener('click', () => pas(-1));
+  document.querySelector('.js-suiv').addEventListener('click', () => pas(1));
+  def.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') pas(-1); if (e.key === 'ArrowRight') pas(1); });
+
+  /* Carte Google Maps : s'affiche sur le site en ligne (bloquée dans l'aperçu Claude) */
+  const h = location.hostname;
+  if (h && !/claude|anthropic/.test(h)) {
+    const f = document.createElement('iframe');
+    f.src = 'https://maps.google.com/maps?q=Nivadasuites%20(6.5078875,2.6046476)&ll=6.5078875,2.6046476&z=16&hl=fr&output=embed';
+    f.title = 'Carte : Résidence NIVADA SUITES, Porto-Novo';
+    f.loading = 'lazy';
+    f.referrerPolicy = 'no-referrer-when-downgrade';
+    document.querySelector('.js-carte').appendChild(f);
+  }
+
+  render();
+}
+{
+const AVIS=[
+ ["Frédégonde K.","Vacances en couple",5,"J'étais de passage à Porto-Novo pour deux jours et je cherchais simplement un endroit tranquille. J'ai trouvé bien plus que ça : un lieu où l'on se sent immédiatement à l'aise, bien accueilli, et où l'on n'a aucune envie de repartir."],
+ ["Sidikou O.","Séjour professionnel",5,"Calme et agréable. Chambres propres et bien climatisées. Eau chaude disponible dans les salles de bain. Wi-Fi 4G dans chaque chambre."],
+ ["Gerflos E.","",5,"Hôtel superbe. Accueil chaleureux, les meubles sont de haute qualité."],
+ ["Chainon A.","Vacances en famille",5,"J'ai noté 5* car j'ai fait plusieurs hôtels du même standing et celui-là est vraiment différent par rapport aux autres : accueil, niveau prix, équipements, propreté et j'en passe."],
+ ["Stania D.","",5,"Pour moi, c'est le meilleur de la place, avec un service au top. Je le recommande vivement à tous les amoureux du beau et du luxe qui souhaitent passer du bon temps loin du train-train quotidien."],
+ ["El Kebir","Vacances entre amis",5,"J'aime bien cet hôtel. Un personnel très accueillant, des chambres luxueuses. Le meilleur endroit pour vous reposer et passer un agréable moment en famille grâce à leur restaurant."],
+ ["Ghislain H.","",5,"L'expérience était à son comble, je n'ai pas les mots pour la décrire. Vraiment, c'était inoubliable."],
+ ["Marc B.","",5,"L'endroit est bien. J'ai bien aimé la nourriture et l'emplacement. Les appartements aussi sont superbes."],
+ ["Kossi André B.","",5,"Hôtel très attractif et pittoresque, prisé par des touristes. Un cadre très confortable et convivial pour un séjour très paisible."],
+ ["Fresnel S.","",5,"C'est un lieu magnifique, vraiment un cadre moderne avec des équipes disponibles et fiables. Des chambres de première qualité et une connexion Wi-Fi très fluide."],
+ ["Yemi A.","",5,"C'est un endroit très calme, bien entretenu et avec un environnement sain. Je vous le recommande, c'est vraiment cool 👍"],
+ ["Axélane A.","",5,"C'était très sympa et l'ambiance fabuleuse. Pour ceux qui n'ont jamais visité, faites un tour, vous ne le regretterez point."],
+ ["Cédric A.","Vacances en famille",4,"Endroit calme et accessible, cadre simple mais correct pour un court séjour ou un moment tranquille."]
+];
+const TEINTES=[["#F2E3CB","#0A2D3B"]];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mur=document.querySelector('.js-avis');
+if(mur){
+  mur.innerHTML=AVIS.map(([n,c,e,t,v],i)=>{const [bg,fg]=TEINTES[0];return `<figure class="mot ${v||''}"><span class="etoiles" aria-label="${e} étoiles sur 5">${'★'.repeat(e)}${'☆'.repeat(5-e)}</span><blockquote>${esc(t)}</blockquote><figcaption class="qui"><div class="ini" style="background:${bg};color:${fg}">${esc(n[0])}</div><div><div class="nom">${esc(n)}</div><div class="ctx">${c?esc(c)+' · ':''}Google</div></div></figcaption></figure>`}).join('');
+  const cartes=[...mur.children],pts=document.querySelector('.js-points');
+  const pas=()=>(cartes[0]?.offsetWidth||320)+20;
+  const prec=document.querySelector('.js-avis-prec'),suiv=document.querySelector('.js-avis-suiv');
+  prec?.addEventListener('click',()=>mur.scrollBy({left:-pas(),behavior:'smooth'}));
+  suiv?.addEventListener('click',()=>mur.scrollBy({left:pas(),behavior:'smooth'}));
+  mur.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();prec?.click()}if(e.key==='ArrowRight'){e.preventDefault();suiv?.click()}});
+  if(pts)pts.innerHTML=cartes.map(()=>'<i></i>').join('');
+  const etat=()=>{const max=mur.scrollWidth-mur.clientWidth-4;if(prec)prec.disabled=mur.scrollLeft<4;if(suiv)suiv.disabled=mur.scrollLeft>=max;const k=Math.round(mur.scrollLeft/pas());if(pts)[...pts.children].forEach((d,j)=>d.classList.toggle('on',j===k))};
+  mur.addEventListener('scroll',()=>requestAnimationFrame(etat),{passive:true});addEventListener('resize',etat);etat();
+}
+}
+{
+const ps=[...document.querySelectorAll('.js-annonce p')];let k=0;
+const lent=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(ps.length>1&&!lent)setInterval(()=>{ps[k].classList.remove('on');k=(k+1)%ps.length;ps[k].classList.add('on')},3200);
+const hero=document.getElementById('accueil'),res=document.getElementById('reserver');
+const bar=document.querySelector('.js-collante'),mob=document.querySelector('.js-mobile');
+const vu={hero:true,res:false};
+const maj=()=>{const on=!vu.hero&&!vu.res;bar?.classList.toggle('on',on);bar?.setAttribute('aria-hidden',String(!on));const l=bar?.querySelector('a');if(l)l.tabIndex=on?0:-1;mob?.classList.toggle('cache',!on)};
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.target===hero)vu.hero=e.isIntersecting;if(e.target===res)vu.res=e.isIntersecting}maj()},{threshold:0.05});
+  if(hero)io.observe(hero);if(res)io.observe(res);
+}else{vu.hero=false;maj()}
+const faq=[...document.querySelectorAll('details[name="faq"]')];
+faq.forEach(d=>d.addEventListener('toggle',()=>{if(d.open)faq.forEach(o=>{if(o!==d)o.open=false})}));
+}
+</script>
+</body>
+</html>
