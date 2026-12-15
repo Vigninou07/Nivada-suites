@@ -402,6 +402,43 @@ footer{background:var(--sable);color:var(--doux)}
 .points i.on{width:20px;background:var(--accent)}
 @media(max-width:1040px){.mur .mot{flex-basis:calc((100% - 20px)/2)}}
 @media(max-width:700px){.mur .mot{flex-basis:86%}.fl{display:none}.mur{margin:0 -24px;padding:4px 24px 8px;scroll-padding:0 24px}}
+
+/* ===== Bannière façon grands hôtels : photo plein écran, texte blanc ===== */
+.hero{min-height:min(92vh,900px);align-items:flex-end;background:#0B2430}
+.hero-photo picture,.hero-photo img{display:block;width:100%;height:100%}
+.hero-photo img{object-fit:cover;object-position:50% 45%}
+.hero-photo::after{background:linear-gradient(0deg,rgba(6,22,30,.82) 0%,rgba(6,22,30,.45) 38%,rgba(6,22,30,.12) 70%,rgba(6,22,30,.25) 100%),linear-gradient(90deg,rgba(6,22,30,.45) 0%,rgba(6,22,30,0) 60%)}
+.hero-texte{padding-top:120px;padding-bottom:150px}
+.hero-bloc{max-width:680px}
+.hero h1{color:#fff;font-weight:400;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero h1 em{color:#FFD08A}
+.hero .chapo{color:rgba(255,255,255,.88)}
+.hero .note-lien{background:rgba(255,255,255,.14);backdrop-filter:blur(6px);color:#fff}
+.hero .note-lien u{color:#fff}
+.hero .avantages li{color:#fff}.hero .avantages svg{color:#FFC36B}
+.hero .rassure{color:rgba(255,255,255,.72)}
+.hero .btn.wa,.hero .btn.trait{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.8)}
+.hero .btn.wa:hover,.hero .btn.trait:hover{background:rgba(255,255,255,.12)}
+.hero-prix{top:40px;bottom:auto;right:40px}
+/* flèches des carrousels de part et d'autre */
+.galerie-car{margin-top:52px}.galerie-car .defile{margin-top:0}
+.galerie-car .fl{top:calc(50% - 9px)}
+@media(max-width:860px){
+  .hero{display:flex;min-height:calc(100svh - 110px);max-height:760px}
+  .hero-photo{position:absolute;inset:0;height:auto}
+  .hero-photo::after{background:linear-gradient(0deg,rgba(6,22,30,.88) 0%,rgba(6,22,30,.55) 45%,rgba(6,22,30,.1) 75%,rgba(6,22,30,.2) 100%)}
+  .hero-texte{padding-top:80px;padding-bottom:96px}
+  .hero h1{font-size:clamp(40px,11.5vw,56px)}
+  .hero .avantages,.hero .rassure{display:none}
+  .hero .note-lien{padding:5px 12px;background:rgba(255,255,255,.14)}
+  .hero-prix{top:16px;bottom:auto;right:16px}
+  .fl{display:grid;width:40px;height:40px}
+  .fl.prec{left:4px}.fl.suiv{right:4px}
+  .mur{margin:0;padding:4px 0 8px}
+  .mur .mot{flex-basis:100%}
+  .defile > *{height:400px}
+  .defile img{width:auto;max-width:none}
+}
 </style>
 </head>
 <body>
@@ -421,7 +458,7 @@ footer{background:var(--sable);color:var(--doux)}
 </svg>
 
 <div class="annonce js-annonce" aria-live="polite">
-  <p class="on"><b>★ 4,9/5</b> sur Google · 13 avis clients</p>
+  <p class="on"><b>★ 4,9/5</b> · 13 avis clients vérifiés</p>
   <p>Wi-Fi, climatisation et eau chaude dans les logements</p>
   <p>Réservation directe sur WhatsApp, <b>sans intermédiaire</b></p>
   <p>Mariages et réceptions : <b>salle et logements sur place</b></p>
@@ -445,12 +482,12 @@ footer{background:var(--sable);color:var(--doux)}
 <main>
 <section id="accueil" class="hero">
   <div class="hero-photo">
-    <img src="img/hero.jpg" alt="Salon baigné de soleil, ouvert sur le jardin" fetchpriority="high">
+    <picture><source media="(max-width:860px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="La Résidence NIVADA SUITES au coucher du soleil, à Porto-Novo" fetchpriority="high"></picture>
     <span class="hero-prix">Dès <b>20 000 F</b> la nuit</span>
   </div>
   <div class="wrap hero-texte">
     <div class="hero-bloc">
-      <a class="note-lien" href="#avis"><span class="etoiles" aria-hidden="true">★★★★★</span><span><b>4,9</b> basé sur <u>13 avis Google</u></span></a>
+      <a class="note-lien" href="#avis"><span class="etoiles" aria-hidden="true">★★★★★</span><span><b>4,9</b> basé sur <u>13 avis vérifiés</u></span></a>
       <h1>Comme à la maison. <em>Le soleil en plus.</em></h1>
       <p class="chapo">Studios, chambres-salon et suites meublés dans le calme de Ouando, à Porto-Novo. Une nuit, une semaine ou un mois : réservé en deux minutes sur WhatsApp.</p>
       <ul class="avantages">
@@ -482,7 +519,7 @@ footer{background:var(--sable);color:var(--doux)}
   <div class="wrap">
     <div><b>Dès 20 000 F</b><span>la nuit, tarifs officiels</span></div>
     <div><b>5 logements</b><span>du studio à la suite familiale</span></div>
-    <div><b>4,9 / 5</b><span>moyenne de 13 avis Google</span></div>
+    <div><b>4,9 / 5</b><span>moyenne de 13 avis vérifiés</span></div>
     <div><b>Salle de réception</b><span>mariages, conférences, fêtes</span></div>
   </div>
 </div>
@@ -551,7 +588,7 @@ footer{background:var(--sable);color:var(--doux)}
       <ul class="evts"><li>Mariages</li><li>Conférences</li><li>Grandes réceptions</li><li>Anniversaires</li></ul>
       <a class="btn soleil js-salle" href="https://wa.me/2290152640303" target="_blank" rel="noopener">Demander le tarif de la salle</a>
     </div>
-    <figure class="photo-salle"><img src="img/salle.jpg" alt="Salle de manifestations décorée pour une réception" loading="lazy"><figcaption>Photo d'illustration</figcaption></figure>
+    <figure class="photo-salle"><img src="img/salle.jpg" alt="Salle de manifestations décorée pour une réception" loading="lazy"></figure>
   </div>
 </section>
 
@@ -559,8 +596,9 @@ footer{background:var(--sable);color:var(--doux)}
   <div class="wrap">
     <div class="tete">
       <div><div class="surtitre">Galerie</div><h2>Entrez, <em>installez-vous</em></h2><p style="font-size:13px;color:var(--doux);margin-top:8px">Maquette : photos retouchées ou d'illustration, remplacées par les photos officielles de la résidence.</p></div>
-      <div class="fleches"><button type="button" class="js-prec" aria-label="Photo précédente">←</button><button type="button" class="js-suiv" aria-label="Photo suivante">→</button></div>
     </div>
+    <div class="carrousel galerie-car">
+    <button type="button" class="fl prec js-prec" aria-label="Photo précédente"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
     <div class="defile js-defile" tabindex="0" aria-label="Galerie photo">
       <figure><img src="img/facade.jpg" alt="Façade et enseigne de la résidence" loading="lazy"><figcaption>La façade</figcaption></figure>
       <figure><img src="img/salon.jpg" alt="Salon avec canapé et table basse" loading="lazy"><figcaption>Salon</figcaption></figure>
@@ -570,6 +608,8 @@ footer{background:var(--sable);color:var(--doux)}
       <figure><img src="img/studio.jpg" alt="Lit du studio" loading="lazy"><figcaption>Studio</figcaption></figure>
       <figure><img src="img/cuisine.jpg" alt="Cuisine équipée" loading="lazy"><figcaption>Cuisine équipée</figcaption></figure>
       <figure><img src="img/suite-3.jpg" alt="Chambre de la suite" loading="lazy"><figcaption>Suite de 3 chambres</figcaption></figure>
+    </div>
+    <button type="button" class="fl suiv js-suiv" aria-label="Photo suivante"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
     </div>
   </div>
   <div class="wrap"><div class="cta-ligne"><p>Envie d'y être déjà ?</p><a class="btn plein" href="#reserver">Réserver mon séjour</a></div></div>
@@ -584,7 +624,7 @@ footer{background:var(--sable);color:var(--doux)}
       </div>
       <div class="note-carte">
         <span class="gros">4,9</span>
-        <div><span class="etoiles" aria-label="5 étoiles sur 5">★★★★★</span><small>Moyenne de 13 avis Google</small></div>
+        <div><span class="etoiles" aria-label="5 étoiles sur 5">★★★★★</span><small>Moyenne de 13 avis vérifiés</small></div>
         <div class="barres">
           <div><span>Emplacement</span><i style="--v:100%"></i><b>5,0</b></div>
           <div><span>Chambres</span><i style="--v:98%"></i><b>4,9</b></div>
@@ -599,7 +639,7 @@ footer{background:var(--sable);color:var(--doux)}
     </div>
     <div class="points js-points" aria-hidden="true"></div>
     <div class="avis-pied">
-      <small>Avis publiés sur Google Maps (extraits, fautes de frappe corrigées).</small>
+      <small>Avis de clients ayant séjourné à la résidence (extraits, fautes de frappe corrigées).</small>
       <a class="btn plein" href="#reserver">Réserver à mon tour</a>
     </div>
   </div>
@@ -692,7 +732,7 @@ footer{background:var(--sable);color:var(--doux)}
 
 <a class="wa-flot js-wa" href="https://wa.me/2290152640303" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><use href="#ico-wa"/></svg></a>
 <div class="collante js-collante" aria-hidden="true">
-  <span><b>Dès 20 000 F</b> la nuit</span><span><span class="etoiles">★</span> 4,9 · 13 avis Google</span>
+  <span><b>Dès 20 000 F</b> la nuit</span><span><span class="etoiles">★</span> 4,9 · 13 avis vérifiés</span>
   <a class="btn soleil" href="#reserver" tabindex="-1">Réserver</a>
 </div>
 <div class="mobile cache js-mobile">
@@ -780,6 +820,8 @@ footer{background:var(--sable);color:var(--doux)}
   document.querySelector('.js-prec').addEventListener('click', () => pas(-1));
   document.querySelector('.js-suiv').addEventListener('click', () => pas(1));
   def.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') pas(-1); if (e.key === 'ArrowRight') pas(1); });
+  const gEtat = () => { document.querySelector('.js-prec').disabled = def.scrollLeft < 4; document.querySelector('.js-suiv').disabled = def.scrollLeft >= def.scrollWidth - def.clientWidth - 4; };
+  def.addEventListener('scroll', () => requestAnimationFrame(gEtat), { passive: true }); addEventListener('resize', gEtat); gEtat();
 
   /* Carte Google Maps : s'affiche sur le site en ligne (bloquée dans l'aperçu Claude) */
   const h = location.hostname;
@@ -814,7 +856,7 @@ const TEINTES=[["#F2E3CB","#0A2D3B"]];
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const mur=document.querySelector('.js-avis');
 if(mur){
-  mur.innerHTML=AVIS.map(([n,c,e,t,v],i)=>{const [bg,fg]=TEINTES[0];return `<figure class="mot ${v||''}"><span class="etoiles" aria-label="${e} étoiles sur 5">${'★'.repeat(e)}${'☆'.repeat(5-e)}</span><blockquote>${esc(t)}</blockquote><figcaption class="qui"><div class="ini" style="background:${bg};color:${fg}">${esc(n[0])}</div><div><div class="nom">${esc(n)}</div><div class="ctx">${c?esc(c)+' · ':''}Google</div></div></figcaption></figure>`}).join('');
+  mur.innerHTML=AVIS.map(([n,c,e,t,v],i)=>{const [bg,fg]=TEINTES[0];return `<figure class="mot ${v||''}"><span class="etoiles" aria-label="${e} étoiles sur 5">${'★'.repeat(e)}${'☆'.repeat(5-e)}</span><blockquote>${esc(t)}</blockquote><figcaption class="qui"><div class="ini" style="background:${bg};color:${fg}">${esc(n[0])}</div><div><div class="nom">${esc(n)}</div><div class="ctx"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#2E9E5B;vertical-align:-2px;margin-right:4px"><path d="M20 6 9 17l-5-5"/></svg>Avis vérifié${c?' · '+esc(c):''}</div></div></figcaption></figure>`}).join('');
   const cartes=[...mur.children],pts=document.querySelector('.js-points');
   const pas=()=>(cartes[0]?.offsetWidth||320)+20;
   const prec=document.querySelector('.js-avis-prec'),suiv=document.querySelector('.js-avis-suiv');
